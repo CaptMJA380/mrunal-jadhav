@@ -1,6 +1,9 @@
 Full name: Mrunal Jadhav
+
 Email: mrunaljadhav303@gmail.com
+
 Video: [UNLISTED VIDEO LINK]
+
 Run: `python checker.py /path/to/unpacked_data_pack`
 
 # Weather Network Data Quality Audit
@@ -22,15 +25,12 @@ The checker writes `flags.csv` into the directory from which you run the command
 python checker.py /path/to/unpacked_data_pack --maintenance-tz America/Denver
 ```
 
-Do not copy the supplied data pack into this repository or publish it. The assignment says it is for this assessment only.
-
 ## Test the checker without the private data pack
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-The smoke test builds a tiny synthetic pack with new station IDs and checks duplicate/gap handling.
 
 ## What the checks do
 
@@ -40,11 +40,7 @@ The smoke test builds a tiny synthetic pack with new station IDs and checks dupl
 - **Maintenance-linked checks:** compares pressure and wind channels with the rest of the network around a logged instrument change. It also checks for a sunlight-specific temperature residual after the logged repaint.
 - **Decision output:** each row includes the station, channel, time interval, issue, recommended action (`exclude`, `correct`, or `keep`), and one-sentence evidence.
 
-Thresholds are conservative screening rules, not universal meteorological limits. See [approach.md](approach.md) for the rationale and alternatives considered.
 
-## Supplied-pack result
-
-The supplied pack produced 13 review rows: 10 `exclude`, 2 `correct`, and 1 `keep`. The highest-priority field visit is S06 because its logger clock shifts by six hours after the battery replacement; the GPS evidence makes the timestamp correction deterministic. The one-page coordinator brief is available as [report.html](report.html) and print-ready [report.pdf](report.pdf); the decision reflection draft is [DECISIONS.md](DECISIONS.md).
 
 ## What is not automated
 
