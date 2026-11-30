@@ -2,7 +2,7 @@ Full name: Mrunal Jadhav
 
 Email: mrunaljadhav303@gmail.com
 
-Video: [UNLISTED VIDEO LINK]
+Video: https://drive.google.com/file/d/1--SYyFibqdkkAFLIdzrMdjImQZHchDqj/view?usp=sharing
 
 Run: `python checker.py /path/to/unpacked_data_pack`
 
