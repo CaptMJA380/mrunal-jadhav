@@ -1,13 +1,5 @@
 #!/usr/bin/env python3
-"""Audit a Ridgeline-format weather-station data pack and write flags.csv.
 
-Usage (from the folder where flags.csv should be written):
-    python checker.py /path/to/ridgeline_data_pack
-
-The checker preserves the input pack. It uses maintenance notes and GPS/NMEA
-clock evidence where available, applies conservative anomaly tests, and writes
-one decision row per detected issue. It does not rewrite source observations.
-"""
 from __future__ import annotations
 
 import argparse
