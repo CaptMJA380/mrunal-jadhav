@@ -1,5 +1,5 @@
-Full name: [YOUR FULL NAME]
-Email: [YOUR EMAIL]
+Full name: Mrunal Jadhav
+Email: mrunaljadhav303@gmail.com
 Video: [UNLISTED VIDEO LINK]
 Run: `python checker.py /path/to/unpacked_data_pack`
 
@@ -52,11 +52,3 @@ The supplied pack produced 13 review rows: 10 `exclude`, 2 `correct`, and 1 `kee
 - Missing data are not interpolated.
 - Low-confidence patterns are retained with a review note rather than automatically rejected.
 - The checker does not claim field calibration or ground truth. The pack README says the weather values are ERA5-based while station hardware and volunteer notes are fictional; the output is therefore an evidence-led audit of the supplied assessment scenario.
-
-## Before submission
-
-1. Replace the first four placeholders with your details and unlisted recording link.
-2. Rewrite `DECISIONS.md` in your own words and make sure you can defend every decision.
-3. Add your complete AI conversation exports to `ai_logs/`. `ai_logs/session-notes.md` is only a process note, not a substitute for the required full export.
-4. Record the 3-minute walkthrough described in `video_script.md`.
-5. Upload this folder to a public GitHub repository named `firstname-lastname`. Do not upload the data pack.
